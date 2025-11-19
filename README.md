@@ -1,3 +1,3 @@
 # investmentcalculator_for_studies
 
-__studies repo__
+__another go repo for practice__
